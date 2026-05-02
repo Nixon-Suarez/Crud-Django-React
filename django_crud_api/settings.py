@@ -121,4 +121,6 @@ USE_TZ = True
 STATIC_URL = 'static/'
 
 # cors headers settings
-CORS_ALLOWED_ORIGINS = []
+CORS_ALLOWED_ORIGINS = [
+    "http://localhost:5173",
+]
